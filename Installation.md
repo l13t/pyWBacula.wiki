@@ -6,11 +6,9 @@
 
 ## Prepare and enable virtual enviroment
 
-`cd pyWBacula
-
-virtualenv venv
-
-source venv/bin/activate`
+`cd pyWBacula`
+`virtualenv venv`
+`source venv/bin/activate`
 
 ## Install python modules
 
